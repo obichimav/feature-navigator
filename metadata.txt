@@ -1,0 +1,39 @@
+[general]
+name=Feature Navigator
+qgisMinimumVersion=3.30
+qgisMaximumVersion=3.99
+description=Sequential feature-by-feature review of QAQC polygons with delete, undo, and merge-to-copy workflow.
+version=0.1.0
+author=Chima Obi
+email=cobi@agerpoint.com
+
+homepage=https://github.com/obichimav/feature-navigator
+repository=https://github.com/obichimav/feature-navigator
+tracker=https://github.com/obichimav/feature-navigator/issues
+
+about=Feature Navigator provides a dock-based interface for sequential QAQC review of vector features.
+    Users step through features one-by-one using a configurable attribute field (default: instance_id),
+    with each feature automatically selected and zoomed to on the map canvas. Invalid polygons can be
+    deleted via the plugin or using native QGIS tools — the plugin stays in sync either way. A built-in
+    undo stack allows restoring mistakenly deleted features. When review is complete, surviving QAQC
+    features are merged with a main prediction layer into a new copy layer, leaving originals untouched.
+    The canvas remains fully interactive throughout the entire workflow.
+
+tags=navigation, review, qaqc, quality, polygon, feature, merge, geojson, vector, inspection, validation
+category=Vector
+icon=icon.png
+
+experimental=True
+deprecated=False
+hasProcessingProvider=no
+server=False
+
+changelog=0.1.0 - Initial release
+    - Sequential navigation by configurable attribute field (default: instance_id)
+    - Delete current feature with full undo support
+    - Handles external deletions via native QGIS tools
+    - Merge surviving QAQC features into a new copy layer
+    - Progress bar and feature counter
+    - Duplicate ID detection on load
+    - Safe handling of removed layers (sip.isdeleted)
+
